@@ -1,0 +1,853 @@
+Date,Product_Category,Actual_Future_Demand,Forecasted_Demand
+2025-05-03,Eau de Parfum,52,54.0
+2025-05-03,Skincare Bundle,57,52.0
+2025-05-03,Eau de Toilette,104,64.0
+2025-05-03,Home Fragrance,62,61.0
+2025-05-04,Eau de Parfum,41,55.0
+2025-05-04,Eau de Toilette,54,74.0
+2025-05-04,Skincare Bundle,68,56.0
+2025-05-04,Home Fragrance,37,53.0
+2025-05-05,Skincare Bundle,61,55.0
+2025-05-05,Eau de Toilette,62,77.0
+2025-05-05,Eau de Parfum,69,54.0
+2025-05-05,Home Fragrance,69,54.0
+2025-05-06,Skincare Bundle,73,49.0
+2025-05-06,Home Fragrance,75,57.0
+2025-05-06,Eau de Toilette,85,80.0
+2025-05-06,Eau de Parfum,52,48.0
+2025-05-07,Eau de Parfum,48,55.0
+2025-05-07,Skincare Bundle,37,49.0
+2025-05-07,Home Fragrance,49,57.0
+2025-05-07,Eau de Toilette,99,81.0
+2025-05-08,Eau de Parfum,105,71.0
+2025-05-08,Skincare Bundle,96,71.0
+2025-05-08,Home Fragrance,55,80.0
+2025-05-08,Eau de Toilette,128,79.0
+2025-05-09,Eau de Parfum,50,70.0
+2025-05-09,Skincare Bundle,77,68.0
+2025-05-09,Home Fragrance,37,84.0
+2025-05-09,Eau de Toilette,94,84.0
+2025-05-10,Eau de Parfum,57,62.0
+2025-05-10,Home Fragrance,33,53.0
+2025-05-10,Skincare Bundle,43,51.0
+2025-05-10,Eau de Toilette,102,69.0
+2025-05-11,Eau de Parfum,60,53.0
+2025-05-11,Eau de Toilette,62,74.0
+2025-05-11,Home Fragrance,46,53.0
+2025-05-11,Skincare Bundle,46,52.0
+2025-05-12,Eau de Toilette,84,75.0
+2025-05-12,Skincare Bundle,63,50.0
+2025-05-12,Home Fragrance,49,57.0
+2025-05-12,Eau de Parfum,51,56.0
+2025-05-13,Home Fragrance,47,61.0
+2025-05-13,Skincare Bundle,49,50.0
+2025-05-13,Eau de Parfum,51,50.0
+2025-05-13,Eau de Toilette,82,76.0
+2025-05-14,Home Fragrance,57,58.0
+2025-05-14,Eau de Toilette,81,79.0
+2025-05-14,Skincare Bundle,58,50.0
+2025-05-14,Eau de Parfum,31,54.0
+2025-05-15,Eau de Parfum,24,70.0
+2025-05-15,Skincare Bundle,78,68.0
+2025-05-15,Eau de Toilette,96,87.0
+2025-05-15,Home Fragrance,84,80.0
+2025-05-16,Skincare Bundle,66,68.0
+2025-05-16,Home Fragrance,71,76.0
+2025-05-16,Eau de Toilette,23,82.0
+2025-05-16,Eau de Parfum,71,70.0
+2025-05-17,Home Fragrance,38,55.0
+2025-05-17,Eau de Parfum,59,52.0
+2025-05-17,Skincare Bundle,43,56.0
+2025-05-17,Eau de Toilette,70,66.0
+2025-05-18,Home Fragrance,36,56.0
+2025-05-18,Skincare Bundle,68,55.0
+2025-05-18,Eau de Parfum,39,51.0
+2025-05-18,Eau de Toilette,83,73.0
+2025-05-19,Home Fragrance,27,57.0
+2025-05-19,Skincare Bundle,18,54.0
+2025-05-19,Eau de Toilette,71,73.0
+2025-05-19,Eau de Parfum,64,53.0
+2025-05-20,Home Fragrance,41,57.0
+2025-05-20,Eau de Parfum,49,53.0
+2025-05-20,Skincare Bundle,58,53.0
+2025-05-20,Eau de Toilette,72,75.0
+2025-05-21,Eau de Toilette,89,73.0
+2025-05-21,Eau de Parfum,76,52.0
+2025-05-21,Home Fragrance,102,55.0
+2025-05-21,Skincare Bundle,55,53.0
+2025-05-22,Eau de Parfum,85,70.0
+2025-05-22,Eau de Toilette,191,82.0
+2025-05-22,Home Fragrance,64,82.0
+2025-05-22,Skincare Bundle,107,71.0
+2025-05-23,Skincare Bundle,70,69.0
+2025-05-23,Eau de Parfum,59,67.0
+2025-05-23,Home Fragrance,122,84.0
+2025-05-23,Eau de Toilette,77,85.0
+2025-05-24,Eau de Parfum,31,54.0
+2025-05-24,Eau de Toilette,49,67.0
+2025-05-24,Home Fragrance,43,64.0
+2025-05-24,Skincare Bundle,40,53.0
+2025-05-25,Eau de Toilette,59,73.0
+2025-05-25,Home Fragrance,72,58.0
+2025-05-25,Eau de Parfum,40,57.0
+2025-05-25,Skincare Bundle,37,54.0
+2025-05-26,Eau de Toilette,56,73.0
+2025-05-26,Eau de Parfum,56,48.0
+2025-05-26,Skincare Bundle,44,51.0
+2025-05-26,Home Fragrance,50,57.0
+2025-05-27,Eau de Parfum,68,53.0
+2025-05-27,Skincare Bundle,53,54.0
+2025-05-27,Home Fragrance,54,57.0
+2025-05-27,Eau de Toilette,75,76.0
+2025-05-28,Eau de Parfum,42,53.0
+2025-05-28,Home Fragrance,86,57.0
+2025-05-28,Skincare Bundle,70,56.0
+2025-05-28,Eau de Toilette,66,74.0
+2025-05-29,Home Fragrance,53,82.0
+2025-05-29,Eau de Toilette,83,84.0
+2025-05-29,Skincare Bundle,81,72.0
+2025-05-29,Eau de Parfum,47,73.0
+2025-05-30,Skincare Bundle,67,67.0
+2025-05-30,Eau de Parfum,75,67.0
+2025-05-30,Eau de Toilette,100,85.0
+2025-05-30,Home Fragrance,69,79.0
+2025-05-31,Eau de Parfum,72,53.0
+2025-05-31,Eau de Toilette,64,69.0
+2025-05-31,Skincare Bundle,36,52.0
+2025-05-31,Home Fragrance,22,63.0
+2025-06-01,Skincare Bundle,51,53.0
+2025-06-01,Eau de Parfum,70,57.0
+2025-06-01,Home Fragrance,85,56.0
+2025-06-01,Eau de Toilette,88,75.0
+2025-06-02,Home Fragrance,48,55.0
+2025-06-02,Eau de Toilette,83,77.0
+2025-06-02,Skincare Bundle,62,54.0
+2025-06-02,Eau de Parfum,63,53.0
+2025-06-03,Eau de Parfum,49,56.0
+2025-06-03,Home Fragrance,39,57.0
+2025-06-03,Eau de Toilette,96,77.0
+2025-06-03,Skincare Bundle,51,55.0
+2025-06-04,Home Fragrance,37,59.0
+2025-06-04,Eau de Parfum,47,54.0
+2025-06-04,Skincare Bundle,22,52.0
+2025-06-04,Eau de Toilette,101,73.0
+2025-06-05,Home Fragrance,45,76.0
+2025-06-05,Eau de Parfum,85,67.0
+2025-06-05,Eau de Toilette,122,84.0
+2025-06-05,Skincare Bundle,27,72.0
+2025-06-06,Skincare Bundle,88,66.0
+2025-06-06,Home Fragrance,37,73.0
+2025-06-06,Eau de Toilette,55,83.0
+2025-06-06,Eau de Parfum,98,65.0
+2025-06-07,Skincare Bundle,44,50.0
+2025-06-07,Home Fragrance,65,53.0
+2025-06-07,Eau de Toilette,83,69.0
+2025-06-07,Eau de Parfum,81,57.0
+2025-06-08,Home Fragrance,50,56.0
+2025-06-08,Eau de Parfum,75,54.0
+2025-06-08,Eau de Toilette,64,74.0
+2025-06-08,Skincare Bundle,53,54.0
+2025-06-09,Skincare Bundle,55,51.0
+2025-06-09,Eau de Toilette,75,74.0
+2025-06-09,Home Fragrance,67,62.0
+2025-06-09,Eau de Parfum,63,54.0
+2025-06-10,Eau de Parfum,28,55.0
+2025-06-10,Skincare Bundle,36,53.0
+2025-06-10,Home Fragrance,61,51.0
+2025-06-10,Eau de Toilette,90,77.0
+2025-06-11,Eau de Toilette,61,76.0
+2025-06-11,Skincare Bundle,47,54.0
+2025-06-11,Eau de Parfum,58,55.0
+2025-06-11,Home Fragrance,58,58.0
+2025-06-12,Eau de Parfum,64,70.0
+2025-06-12,Eau de Toilette,118,89.0
+2025-06-12,Home Fragrance,53,78.0
+2025-06-12,Skincare Bundle,47,68.0
+2025-06-13,Home Fragrance,70,76.0
+2025-06-13,Skincare Bundle,7,70.0
+2025-06-13,Eau de Parfum,123,70.0
+2025-06-13,Eau de Toilette,102,89.0
+2025-06-14,Eau de Toilette,64,68.0
+2025-06-14,Home Fragrance,47,65.0
+2025-06-14,Skincare Bundle,51,54.0
+2025-06-14,Eau de Parfum,63,54.0
+2025-06-15,Home Fragrance,38,52.0
+2025-06-15,Eau de Parfum,63,50.0
+2025-06-15,Eau de Toilette,120,74.0
+2025-06-15,Skincare Bundle,65,53.0
+2025-06-16,Eau de Toilette,66,74.0
+2025-06-16,Skincare Bundle,55,52.0
+2025-06-16,Home Fragrance,45,61.0
+2025-06-16,Eau de Parfum,43,52.0
+2025-06-17,Eau de Parfum,49,53.0
+2025-06-17,Eau de Toilette,74,77.0
+2025-06-17,Skincare Bundle,68,52.0
+2025-06-17,Home Fragrance,49,59.0
+2025-06-18,Eau de Parfum,34,49.0
+2025-06-18,Skincare Bundle,48,52.0
+2025-06-18,Home Fragrance,29,57.0
+2025-06-18,Eau de Toilette,102,78.0
+2025-06-19,Skincare Bundle,38,72.0
+2025-06-19,Eau de Toilette,111,88.0
+2025-06-19,Eau de Parfum,45,72.0
+2025-06-19,Home Fragrance,94,74.0
+2025-06-20,Home Fragrance,29,75.0
+2025-06-20,Eau de Toilette,120,85.0
+2025-06-20,Eau de Parfum,50,68.0
+2025-06-20,Skincare Bundle,90,68.0
+2025-06-21,Skincare Bundle,29,58.0
+2025-06-21,Eau de Parfum,65,60.0
+2025-06-21,Eau de Toilette,75,72.0
+2025-06-21,Home Fragrance,34,53.0
+2025-06-22,Skincare Bundle,80,52.0
+2025-06-22,Eau de Parfum,47,54.0
+2025-06-22,Eau de Toilette,116,75.0
+2025-06-22,Home Fragrance,64,56.0
+2025-06-23,Skincare Bundle,67,52.0
+2025-06-23,Eau de Toilette,95,75.0
+2025-06-23,Eau de Parfum,37,54.0
+2025-06-23,Home Fragrance,54,57.0
+2025-06-24,Eau de Toilette,159,77.0
+2025-06-24,Eau de Parfum,66,51.0
+2025-06-24,Home Fragrance,58,57.0
+2025-06-24,Skincare Bundle,52,51.0
+2025-06-25,Home Fragrance,61,56.0
+2025-06-25,Skincare Bundle,61,54.0
+2025-06-25,Eau de Parfum,53,53.0
+2025-06-25,Eau de Toilette,82,78.0
+2025-06-26,Home Fragrance,117,83.0
+2025-06-26,Eau de Toilette,59,89.0
+2025-06-26,Skincare Bundle,32,69.0
+2025-06-26,Eau de Parfum,93,73.0
+2025-06-27,Eau de Toilette,167,88.0
+2025-06-27,Eau de Parfum,18,70.0
+2025-06-27,Home Fragrance,75,87.0
+2025-06-27,Skincare Bundle,59,68.0
+2025-06-28,Eau de Parfum,43,55.0
+2025-06-28,Eau de Toilette,47,73.0
+2025-06-28,Home Fragrance,67,61.0
+2025-06-28,Skincare Bundle,80,52.0
+2025-06-29,Eau de Parfum,111,50.0
+2025-06-29,Skincare Bundle,65,54.0
+2025-06-29,Home Fragrance,63,55.0
+2025-06-29,Eau de Toilette,46,74.0
+2025-06-30,Eau de Toilette,85,74.0
+2025-06-30,Skincare Bundle,31,55.0
+2025-06-30,Eau de Parfum,71,52.0
+2025-06-30,Home Fragrance,49,57.0
+2025-07-01,Eau de Toilette,24,55.0
+2025-07-01,Home Fragrance,34,55.0
+2025-07-01,Skincare Bundle,23,54.0
+2025-07-01,Eau de Parfum,67,51.0
+2025-07-02,Eau de Parfum,79,53.0
+2025-07-02,Eau de Toilette,62,54.0
+2025-07-02,Skincare Bundle,11,51.0
+2025-07-02,Home Fragrance,39,57.0
+2025-07-03,Skincare Bundle,68,72.0
+2025-07-03,Eau de Parfum,73,73.0
+2025-07-03,Eau de Toilette,62,79.0
+2025-07-03,Home Fragrance,73,83.0
+2025-07-04,Home Fragrance,78,78.0
+2025-07-04,Skincare Bundle,56,68.0
+2025-07-04,Eau de Parfum,74,69.0
+2025-07-04,Eau de Toilette,12,77.0
+2025-07-05,Eau de Parfum,35,53.0
+2025-07-05,Home Fragrance,20,58.0
+2025-07-05,Skincare Bundle,67,55.0
+2025-07-05,Eau de Toilette,52,66.0
+2025-07-06,Eau de Parfum,61,53.0
+2025-07-06,Skincare Bundle,57,49.0
+2025-07-06,Home Fragrance,28,52.0
+2025-07-06,Eau de Toilette,77,56.0
+2025-07-07,Eau de Parfum,47,53.0
+2025-07-07,Eau de Toilette,44,55.0
+2025-07-07,Home Fragrance,68,52.0
+2025-07-07,Skincare Bundle,63,51.0
+2025-07-08,Home Fragrance,61,56.0
+2025-07-08,Eau de Parfum,27,52.0
+2025-07-08,Skincare Bundle,24,48.0
+2025-07-08,Eau de Toilette,63,57.0
+2025-07-09,Skincare Bundle,69,54.0
+2025-07-09,Eau de Parfum,41,53.0
+2025-07-09,Home Fragrance,27,53.0
+2025-07-09,Eau de Toilette,84,55.0
+2025-07-10,Eau de Toilette,110,78.0
+2025-07-10,Eau de Parfum,101,74.0
+2025-07-10,Home Fragrance,99,83.0
+2025-07-10,Skincare Bundle,75,68.0
+2025-07-11,Skincare Bundle,81,65.0
+2025-07-11,Eau de Parfum,105,68.0
+2025-07-11,Eau de Toilette,72,75.0
+2025-07-11,Home Fragrance,33,77.0
+2025-07-12,Eau de Parfum,33,59.0
+2025-07-12,Eau de Toilette,70,63.0
+2025-07-12,Skincare Bundle,43,55.0
+2025-07-12,Home Fragrance,39,56.0
+2025-07-13,Home Fragrance,28,57.0
+2025-07-13,Skincare Bundle,65,50.0
+2025-07-13,Eau de Parfum,55,54.0
+2025-07-13,Eau de Toilette,74,55.0
+2025-07-14,Home Fragrance,57,57.0
+2025-07-14,Eau de Parfum,49,53.0
+2025-07-14,Skincare Bundle,41,50.0
+2025-07-14,Eau de Toilette,54,57.0
+2025-07-15,Home Fragrance,65,56.0
+2025-07-15,Skincare Bundle,88,51.0
+2025-07-15,Eau de Parfum,41,55.0
+2025-07-15,Eau de Toilette,55,57.0
+2025-07-16,Eau de Parfum,33,54.0
+2025-07-16,Eau de Toilette,49,57.0
+2025-07-16,Skincare Bundle,29,48.0
+2025-07-16,Home Fragrance,44,56.0
+2025-07-17,Eau de Toilette,75,75.0
+2025-07-17,Skincare Bundle,64,65.0
+2025-07-17,Eau de Parfum,84,73.0
+2025-07-17,Home Fragrance,60,79.0
+2025-07-18,Eau de Parfum,58,70.0
+2025-07-18,Home Fragrance,76,75.0
+2025-07-18,Eau de Toilette,65,73.0
+2025-07-18,Skincare Bundle,65,66.0
+2025-07-19,Eau de Toilette,60,62.0
+2025-07-19,Eau de Parfum,46,54.0
+2025-07-19,Skincare Bundle,24,56.0
+2025-07-19,Home Fragrance,26,57.0
+2025-07-20,Skincare Bundle,44,48.0
+2025-07-20,Eau de Toilette,74,55.0
+2025-07-20,Eau de Parfum,42,56.0
+2025-07-20,Home Fragrance,39,55.0
+2025-07-21,Home Fragrance,46,51.0
+2025-07-21,Skincare Bundle,76,54.0
+2025-07-21,Eau de Toilette,54,56.0
+2025-07-21,Eau de Parfum,57,53.0
+2025-07-22,Home Fragrance,89,49.0
+2025-07-22,Eau de Parfum,54,52.0
+2025-07-22,Skincare Bundle,45,53.0
+2025-07-22,Eau de Toilette,42,56.0
+2025-07-23,Eau de Toilette,41,56.0
+2025-07-23,Eau de Parfum,31,52.0
+2025-07-23,Skincare Bundle,41,52.0
+2025-07-23,Home Fragrance,45,48.0
+2025-07-24,Home Fragrance,87,73.0
+2025-07-24,Eau de Parfum,107,70.0
+2025-07-24,Skincare Bundle,71,71.0
+2025-07-24,Eau de Toilette,52,77.0
+2025-07-25,Eau de Toilette,30,79.0
+2025-07-25,Home Fragrance,82,74.0
+2025-07-25,Eau de Parfum,107,72.0
+2025-07-25,Skincare Bundle,40,70.0
+2025-07-26,Skincare Bundle,63,54.0
+2025-07-26,Eau de Toilette,62,64.0
+2025-07-26,Home Fragrance,83,55.0
+2025-07-26,Eau de Parfum,63,57.0
+2025-07-27,Skincare Bundle,33,51.0
+2025-07-27,Eau de Toilette,33,59.0
+2025-07-27,Eau de Parfum,50,56.0
+2025-07-27,Home Fragrance,86,57.0
+2025-07-28,Skincare Bundle,48,52.0
+2025-07-28,Eau de Parfum,51,55.0
+2025-07-28,Eau de Toilette,56,58.0
+2025-07-28,Home Fragrance,18,57.0
+2025-07-29,Eau de Toilette,61,57.0
+2025-07-29,Home Fragrance,60,57.0
+2025-07-29,Eau de Parfum,67,53.0
+2025-07-29,Skincare Bundle,40,54.0
+2025-07-30,Home Fragrance,23,57.0
+2025-07-30,Eau de Parfum,52,58.0
+2025-07-30,Skincare Bundle,80,52.0
+2025-07-30,Eau de Toilette,71,58.0
+2025-07-31,Eau de Parfum,62,77.0
+2025-07-31,Home Fragrance,49,79.0
+2025-07-31,Skincare Bundle,72,66.0
+2025-07-31,Eau de Toilette,106,81.0
+2025-08-01,Home Fragrance,84,77.0
+2025-08-01,Skincare Bundle,75,68.0
+2025-08-01,Eau de Toilette,57,79.0
+2025-08-01,Eau de Parfum,80,75.0
+2025-08-02,Skincare Bundle,63,58.0
+2025-08-02,Eau de Toilette,74,68.0
+2025-08-02,Home Fragrance,55,58.0
+2025-08-02,Eau de Parfum,36,64.0
+2025-08-03,Eau de Toilette,58,58.0
+2025-08-03,Skincare Bundle,69,48.0
+2025-08-03,Home Fragrance,50,52.0
+2025-08-03,Eau de Parfum,61,58.0
+2025-08-04,Eau de Toilette,40,57.0
+2025-08-04,Skincare Bundle,52,49.0
+2025-08-04,Eau de Parfum,58,58.0
+2025-08-04,Home Fragrance,42,54.0
+2025-08-05,Eau de Parfum,42,58.0
+2025-08-05,Skincare Bundle,86,49.0
+2025-08-05,Home Fragrance,43,52.0
+2025-08-05,Eau de Toilette,49,54.0
+2025-08-06,Eau de Parfum,42,57.0
+2025-08-06,Home Fragrance,22,58.0
+2025-08-06,Skincare Bundle,51,50.0
+2025-08-06,Eau de Toilette,78,60.0
+2025-08-07,Eau de Parfum,41,70.0
+2025-08-07,Eau de Toilette,78,78.0
+2025-08-07,Home Fragrance,69,81.0
+2025-08-07,Skincare Bundle,76,70.0
+2025-08-08,Eau de Toilette,128,77.0
+2025-08-08,Eau de Parfum,45,69.0
+2025-08-08,Skincare Bundle,81,67.0
+2025-08-08,Home Fragrance,72,77.0
+2025-08-09,Home Fragrance,32,56.0
+2025-08-09,Skincare Bundle,60,53.0
+2025-08-09,Eau de Toilette,52,55.0
+2025-08-09,Eau de Parfum,50,60.0
+2025-08-10,Eau de Toilette,59,54.0
+2025-08-10,Home Fragrance,56,54.0
+2025-08-10,Skincare Bundle,68,53.0
+2025-08-10,Eau de Parfum,66,58.0
+2025-08-11,Home Fragrance,55,51.0
+2025-08-11,Eau de Parfum,40,54.0
+2025-08-11,Skincare Bundle,67,54.0
+2025-08-11,Eau de Toilette,28,55.0
+2025-08-12,Skincare Bundle,62,52.0
+2025-08-12,Eau de Parfum,47,59.0
+2025-08-12,Home Fragrance,27,55.0
+2025-08-12,Eau de Toilette,39,55.0
+2025-08-13,Eau de Toilette,50,56.0
+2025-08-13,Eau de Parfum,78,53.0
+2025-08-13,Home Fragrance,60,47.0
+2025-08-13,Skincare Bundle,50,51.0
+2025-08-14,Skincare Bundle,69,67.0
+2025-08-14,Eau de Toilette,54,79.0
+2025-08-14,Eau de Parfum,71,69.0
+2025-08-14,Home Fragrance,55,75.0
+2025-08-15,Skincare Bundle,62,67.0
+2025-08-15,Home Fragrance,51,69.0
+2025-08-15,Eau de Toilette,91,77.0
+2025-08-15,Eau de Parfum,75,69.0
+2025-08-16,Eau de Parfum,53,54.0
+2025-08-16,Skincare Bundle,50,54.0
+2025-08-16,Home Fragrance,79,57.0
+2025-08-16,Eau de Toilette,37,61.0
+2025-08-17,Home Fragrance,61,51.0
+2025-08-17,Eau de Parfum,47,52.0
+2025-08-17,Skincare Bundle,58,53.0
+2025-08-17,Eau de Toilette,20,55.0
+2025-08-18,Home Fragrance,60,55.0
+2025-08-18,Eau de Toilette,95,56.0
+2025-08-18,Eau de Parfum,87,51.0
+2025-08-18,Skincare Bundle,33,52.0
+2025-08-19,Eau de Parfum,53,54.0
+2025-08-19,Skincare Bundle,0,55.0
+2025-08-19,Eau de Toilette,65,55.0
+2025-08-19,Home Fragrance,54,50.0
+2025-08-20,Eau de Toilette,101,56.0
+2025-08-20,Skincare Bundle,46,49.0
+2025-08-20,Eau de Parfum,50,51.0
+2025-08-20,Home Fragrance,55,53.0
+2025-08-21,Eau de Toilette,75,77.0
+2025-08-21,Eau de Parfum,64,73.0
+2025-08-21,Home Fragrance,58,82.0
+2025-08-21,Skincare Bundle,61,73.0
+2025-08-22,Skincare Bundle,73,67.0
+2025-08-22,Eau de Toilette,112,76.0
+2025-08-22,Eau de Parfum,26,69.0
+2025-08-22,Home Fragrance,105,77.0
+2025-08-23,Eau de Parfum,64,57.0
+2025-08-23,Home Fragrance,54,59.0
+2025-08-23,Eau de Toilette,45,56.0
+2025-08-23,Skincare Bundle,49,58.0
+2025-08-24,Home Fragrance,35,54.0
+2025-08-24,Eau de Toilette,62,59.0
+2025-08-24,Skincare Bundle,67,51.0
+2025-08-24,Eau de Parfum,86,55.0
+2025-08-25,Home Fragrance,58,56.0
+2025-08-25,Eau de Parfum,65,55.0
+2025-08-25,Skincare Bundle,49,50.0
+2025-08-25,Eau de Toilette,67,57.0
+2025-08-26,Skincare Bundle,26,51.0
+2025-08-26,Eau de Parfum,52,60.0
+2025-08-26,Eau de Toilette,49,57.0
+2025-08-26,Home Fragrance,52,55.0
+2025-08-27,Eau de Toilette,46,52.0
+2025-08-27,Eau de Parfum,41,55.0
+2025-08-27,Skincare Bundle,24,51.0
+2025-08-27,Home Fragrance,63,56.0
+2025-08-28,Eau de Toilette,58,71.0
+2025-08-28,Home Fragrance,68,81.0
+2025-08-28,Skincare Bundle,87,71.0
+2025-08-28,Eau de Parfum,68,74.0
+2025-08-29,Eau de Toilette,90,75.0
+2025-08-29,Eau de Parfum,37,83.0
+2025-08-29,Skincare Bundle,69,69.0
+2025-08-29,Home Fragrance,95,77.0
+2025-08-30,Eau de Toilette,72,60.0
+2025-08-30,Eau de Parfum,93,60.0
+2025-08-30,Skincare Bundle,72,57.0
+2025-08-30,Home Fragrance,74,56.0
+2025-08-31,Home Fragrance,29,48.0
+2025-08-31,Eau de Parfum,22,54.0
+2025-08-31,Eau de Toilette,61,61.0
+2025-08-31,Skincare Bundle,64,55.0
+2025-09-01,Eau de Toilette,44,63.0
+2025-09-01,Eau de Parfum,46,56.0
+2025-09-01,Skincare Bundle,56,54.0
+2025-09-01,Home Fragrance,45,81.0
+2025-09-02,Eau de Parfum,28,57.0
+2025-09-02,Eau de Toilette,55,57.0
+2025-09-02,Home Fragrance,77,87.0
+2025-09-02,Skincare Bundle,50,53.0
+2025-09-03,Home Fragrance,61,73.0
+2025-09-03,Eau de Parfum,76,55.0
+2025-09-03,Skincare Bundle,74,54.0
+2025-09-03,Eau de Toilette,57,56.0
+2025-09-04,Eau de Parfum,85,74.0
+2025-09-04,Home Fragrance,97,89.0
+2025-09-04,Eau de Toilette,36,79.0
+2025-09-04,Skincare Bundle,38,69.0
+2025-09-05,Eau de Toilette,106,78.0
+2025-09-05,Eau de Parfum,69,69.0
+2025-09-05,Home Fragrance,120,93.0
+2025-09-05,Skincare Bundle,67,67.0
+2025-09-06,Home Fragrance,76,89.0
+2025-09-06,Eau de Toilette,52,57.0
+2025-09-06,Eau de Parfum,51,61.0
+2025-09-06,Skincare Bundle,76,55.0
+2025-09-07,Home Fragrance,75,80.0
+2025-09-07,Skincare Bundle,73,52.0
+2025-09-07,Eau de Toilette,87,56.0
+2025-09-07,Eau de Parfum,28,63.0
+2025-09-08,Skincare Bundle,64,51.0
+2025-09-08,Home Fragrance,44,82.0
+2025-09-08,Eau de Toilette,55,57.0
+2025-09-08,Eau de Parfum,56,51.0
+2025-09-09,Eau de Toilette,36,57.0
+2025-09-09,Eau de Parfum,52,52.0
+2025-09-09,Home Fragrance,77,76.0
+2025-09-09,Skincare Bundle,59,51.0
+2025-09-10,Eau de Toilette,66,56.0
+2025-09-10,Home Fragrance,108,78.0
+2025-09-10,Eau de Parfum,16,56.0
+2025-09-10,Skincare Bundle,46,50.0
+2025-09-11,Eau de Toilette,72,85.0
+2025-09-11,Skincare Bundle,74,70.0
+2025-09-11,Home Fragrance,112,95.0
+2025-09-11,Eau de Parfum,69,69.0
+2025-09-12,Eau de Toilette,50,74.0
+2025-09-12,Eau de Parfum,71,72.0
+2025-09-12,Home Fragrance,77,94.0
+2025-09-12,Skincare Bundle,97,67.0
+2025-09-13,Home Fragrance,47,93.0
+2025-09-13,Eau de Toilette,42,57.0
+2025-09-13,Skincare Bundle,44,56.0
+2025-09-13,Eau de Parfum,28,61.0
+2025-09-14,Home Fragrance,107,81.0
+2025-09-14,Eau de Toilette,48,55.0
+2025-09-14,Skincare Bundle,38,52.0
+2025-09-14,Eau de Parfum,54,59.0
+2025-09-15,Eau de Toilette,95,60.0
+2025-09-15,Skincare Bundle,18,54.0
+2025-09-15,Eau de Parfum,83,55.0
+2025-09-15,Home Fragrance,70,82.0
+2025-09-16,Skincare Bundle,72,53.0
+2025-09-16,Home Fragrance,72,86.0
+2025-09-16,Eau de Parfum,66,56.0
+2025-09-16,Eau de Toilette,68,57.0
+2025-09-17,Skincare Bundle,74,52.0
+2025-09-17,Home Fragrance,86,85.0
+2025-09-17,Eau de Toilette,43,54.0
+2025-09-17,Eau de Parfum,28,56.0
+2025-09-18,Eau de Toilette,63,83.0
+2025-09-18,Home Fragrance,140,90.0
+2025-09-18,Skincare Bundle,37,72.0
+2025-09-18,Eau de Parfum,52,74.0
+2025-09-19,Eau de Parfum,78,70.0
+2025-09-19,Eau de Toilette,66,76.0
+2025-09-19,Home Fragrance,126,92.0
+2025-09-19,Skincare Bundle,76,68.0
+2025-09-20,Skincare Bundle,58,53.0
+2025-09-20,Eau de Parfum,66,58.0
+2025-09-20,Home Fragrance,92,88.0
+2025-09-20,Eau de Toilette,32,60.0
+2025-09-21,Eau de Parfum,63,56.0
+2025-09-21,Home Fragrance,122,78.0
+2025-09-21,Eau de Toilette,56,55.0
+2025-09-21,Skincare Bundle,94,39.0
+2025-09-22,Eau de Parfum,93,56.0
+2025-09-22,Home Fragrance,72,78.0
+2025-09-22,Skincare Bundle,53,54.0
+2025-09-22,Eau de Toilette,61,57.0
+2025-09-23,Eau de Parfum,50,57.0
+2025-09-23,Home Fragrance,80,82.0
+2025-09-23,Skincare Bundle,56,52.0
+2025-09-23,Eau de Toilette,53,58.0
+2025-09-24,Skincare Bundle,22,56.0
+2025-09-24,Home Fragrance,69,83.0
+2025-09-24,Eau de Parfum,15,55.0
+2025-09-24,Eau de Toilette,75,57.0
+2025-09-25,Skincare Bundle,90,73.0
+2025-09-25,Eau de Parfum,76,74.0
+2025-09-25,Eau de Toilette,81,81.0
+2025-09-25,Home Fragrance,130,91.0
+2025-09-26,Skincare Bundle,30,67.0
+2025-09-26,Eau de Parfum,47,71.0
+2025-09-26,Eau de Toilette,45,78.0
+2025-09-26,Home Fragrance,133,89.0
+2025-09-27,Home Fragrance,66,83.0
+2025-09-27,Skincare Bundle,48,62.0
+2025-09-27,Eau de Parfum,58,58.0
+2025-09-27,Eau de Toilette,80,57.0
+2025-09-28,Eau de Toilette,33,59.0
+2025-09-28,Skincare Bundle,81,52.0
+2025-09-28,Home Fragrance,27,84.0
+2025-09-28,Eau de Parfum,42,54.0
+2025-09-29,Home Fragrance,79,80.0
+2025-09-29,Eau de Toilette,64,58.0
+2025-09-29,Eau de Parfum,42,55.0
+2025-09-29,Skincare Bundle,46,50.0
+2025-09-30,Eau de Toilette,51,58.0
+2025-09-30,Eau de Parfum,74,57.0
+2025-09-30,Skincare Bundle,41,54.0
+2025-09-30,Home Fragrance,106,83.0
+2025-10-01,Skincare Bundle,67,120.0
+2025-10-01,Eau de Parfum,65,148.0
+2025-10-01,Home Fragrance,95,139.0
+2025-10-01,Eau de Toilette,31,120.0
+2025-10-02,Skincare Bundle,73,143.0
+2025-10-02,Eau de Parfum,136,179.0
+2025-10-02,Eau de Toilette,107,152.0
+2025-10-02,Home Fragrance,102,158.0
+2025-10-03,Skincare Bundle,88,133.0
+2025-10-03,Home Fragrance,87,157.0
+2025-10-03,Eau de Toilette,92,130.0
+2025-10-03,Eau de Parfum,99,163.0
+2025-10-04,Eau de Toilette,40,110.0
+2025-10-04,Home Fragrance,137,140.0
+2025-10-04,Skincare Bundle,81,119.0
+2025-10-04,Eau de Parfum,56,147.0
+2025-10-05,Skincare Bundle,74,121.0
+2025-10-05,Eau de Toilette,68,131.0
+2025-10-05,Home Fragrance,33,142.0
+2025-10-05,Eau de Parfum,45,153.0
+2025-10-06,Eau de Parfum,43,155.0
+2025-10-06,Skincare Bundle,116,125.0
+2025-10-06,Eau de Toilette,63,128.0
+2025-10-06,Home Fragrance,55,145.0
+2025-10-07,Skincare Bundle,102,126.0
+2025-10-07,Eau de Toilette,36,119.0
+2025-10-07,Eau de Parfum,79,155.0
+2025-10-07,Home Fragrance,107,150.0
+2025-10-08,Eau de Parfum,73,148.0
+2025-10-08,Skincare Bundle,126,119.0
+2025-10-08,Eau de Toilette,63,117.0
+2025-10-08,Home Fragrance,75,136.0
+2025-10-09,Eau de Toilette,87,131.0
+2025-10-09,Home Fragrance,164,165.0
+2025-10-09,Eau de Parfum,69,165.0
+2025-10-09,Skincare Bundle,122,142.0
+2025-10-10,Home Fragrance,58,157.0
+2025-10-10,Skincare Bundle,142,132.0
+2025-10-10,Eau de Parfum,111,160.0
+2025-10-10,Eau de Toilette,71,153.0
+2025-10-11,Skincare Bundle,28,120.0
+2025-10-11,Eau de Toilette,54,120.0
+2025-10-11,Eau de Parfum,50,145.0
+2025-10-11,Home Fragrance,111,130.0
+2025-10-12,Eau de Parfum,112,148.0
+2025-10-12,Home Fragrance,54,136.0
+2025-10-12,Eau de Toilette,60,128.0
+2025-10-12,Skincare Bundle,109,123.0
+2025-10-13,Eau de Toilette,57,128.0
+2025-10-13,Eau de Parfum,100,151.0
+2025-10-13,Home Fragrance,66,137.0
+2025-10-13,Skincare Bundle,57,124.0
+2025-10-14,Eau de Parfum,33,147.0
+2025-10-14,Home Fragrance,84,148.0
+2025-10-14,Eau de Toilette,66,128.0
+2025-10-14,Skincare Bundle,100,124.0
+2025-10-15,Skincare Bundle,119,118.0
+2025-10-15,Home Fragrance,102,133.0
+2025-10-15,Eau de Parfum,82,141.0
+2025-10-15,Eau de Toilette,106,144.0
+2025-10-16,Skincare Bundle,138,143.0
+2025-10-16,Home Fragrance,89,178.0
+2025-10-16,Eau de Parfum,111,168.0
+2025-10-16,Eau de Toilette,87,141.0
+2025-10-17,Skincare Bundle,111,132.0
+2025-10-17,Home Fragrance,23,160.0
+2025-10-17,Eau de Toilette,60,139.0
+2025-10-17,Eau de Parfum,136,159.0
+2025-10-18,Eau de Parfum,97,146.0
+2025-10-18,Eau de Toilette,65,131.0
+2025-10-18,Home Fragrance,100,133.0
+2025-10-18,Skincare Bundle,72,124.0
+2025-10-19,Home Fragrance,85,150.0
+2025-10-19,Skincare Bundle,60,125.0
+2025-10-19,Eau de Parfum,94,154.0
+2025-10-19,Eau de Toilette,37,132.0
+2025-10-20,Eau de Toilette,56,110.0
+2025-10-20,Home Fragrance,82,146.0
+2025-10-20,Skincare Bundle,51,150.0
+2025-10-20,Eau de Parfum,30,157.0
+2025-10-21,Home Fragrance,77,145.0
+2025-10-21,Eau de Parfum,106,154.0
+2025-10-21,Eau de Toilette,70,117.0
+2025-10-21,Skincare Bundle,151,113.0
+2025-10-22,Home Fragrance,291,145.0
+2025-10-22,Eau de Toilette,119,107.0
+2025-10-22,Eau de Parfum,188,146.0
+2025-10-22,Skincare Bundle,185,119.0
+2025-10-23,Eau de Parfum,319,169.0
+2025-10-23,Home Fragrance,218,208.0
+2025-10-23,Eau de Toilette,167,144.0
+2025-10-23,Skincare Bundle,266,139.0
+2025-10-24,Eau de Parfum,109,159.0
+2025-10-24,Skincare Bundle,198,136.0
+2025-10-24,Home Fragrance,197,185.0
+2025-10-24,Eau de Toilette,155,119.0
+2025-10-25,Eau de Toilette,82,110.0
+2025-10-25,Eau de Parfum,215,148.0
+2025-10-25,Home Fragrance,100,169.0
+2025-10-25,Skincare Bundle,139,121.0
+2025-10-26,Eau de Toilette,142,115.0
+2025-10-26,Home Fragrance,180,146.0
+2025-10-26,Eau de Parfum,187,153.0
+2025-10-26,Skincare Bundle,185,133.0
+2025-10-27,Eau de Toilette,75,116.0
+2025-10-27,Skincare Bundle,143,130.0
+2025-10-27,Eau de Parfum,60,154.0
+2025-10-27,Home Fragrance,201,156.0
+2025-10-28,Home Fragrance,255,161.0
+2025-10-28,Skincare Bundle,129,125.0
+2025-10-28,Eau de Parfum,166,155.0
+2025-10-28,Eau de Toilette,136,101.0
+2025-10-29,Skincare Bundle,162,122.0
+2025-10-29,Eau de Parfum,151,148.0
+2025-10-29,Eau de Toilette,111,109.0
+2025-10-29,Home Fragrance,237,153.0
+2025-10-30,Skincare Bundle,143,139.0
+2025-10-30,Home Fragrance,262,206.0
+2025-10-30,Eau de Toilette,150,118.0
+2025-10-30,Eau de Parfum,265,186.0
+2025-10-31,Skincare Bundle,177,145.0
+2025-10-31,Eau de Parfum,203,162.0
+2025-10-31,Eau de Toilette,142,123.0
+2025-10-31,Home Fragrance,168,203.0
+2025-11-01,Skincare Bundle,68,121.0
+2025-11-01,Eau de Parfum,114,150.0
+2025-11-01,Home Fragrance,111,165.0
+2025-11-01,Eau de Toilette,100,115.0
+2025-11-02,Eau de Parfum,186,160.0
+2025-11-02,Home Fragrance,147,168.0
+2025-11-02,Skincare Bundle,79,126.0
+2025-11-02,Eau de Toilette,94,123.0
+2025-11-03,Eau de Toilette,90,104.0
+2025-11-03,Home Fragrance,264,174.0
+2025-11-03,Skincare Bundle,166,130.0
+2025-11-03,Eau de Parfum,135,170.0
+2025-11-04,Home Fragrance,147,162.0
+2025-11-04,Skincare Bundle,111,128.0
+2025-11-04,Eau de Parfum,139,158.0
+2025-11-04,Eau de Toilette,86,105.0
+2025-11-05,Skincare Bundle,103,114.0
+2025-11-05,Eau de Toilette,104,107.0
+2025-11-05,Home Fragrance,192,158.0
+2025-11-05,Eau de Parfum,144,148.0
+2025-11-06,Eau de Toilette,178,144.0
+2025-11-06,Eau de Parfum,218,185.0
+2025-11-06,Home Fragrance,241,245.0
+2025-11-06,Skincare Bundle,115,153.0
+2025-11-07,Eau de Toilette,199,120.0
+2025-11-07,Skincare Bundle,81,138.0
+2025-11-07,Home Fragrance,236,211.0
+2025-11-07,Eau de Parfum,167,161.0
+2025-11-08,Skincare Bundle,130,128.0
+2025-11-08,Home Fragrance,86,163.0
+2025-11-08,Eau de Parfum,191,153.0
+2025-11-08,Eau de Toilette,85,110.0
+2025-11-09,Home Fragrance,157,157.0
+2025-11-09,Eau de Toilette,122,125.0
+2025-11-09,Skincare Bundle,61,122.0
+2025-11-09,Eau de Parfum,183,167.0
+2025-11-10,Skincare Bundle,49,150.0
+2025-11-10,Eau de Toilette,164,147.0
+2025-11-10,Home Fragrance,72,186.0
+2025-11-10,Eau de Parfum,146,195.0
+2025-11-11,Skincare Bundle,135,150.0
+2025-11-11,Eau de Toilette,139,153.0
+2025-11-11,Eau de Parfum,109,190.0
+2025-11-11,Home Fragrance,164,187.0
+2025-11-12,Skincare Bundle,81,123.0
+2025-11-12,Eau de Toilette,75,72.0
+2025-11-12,Eau de Parfum,128,134.0
+2025-11-12,Home Fragrance,201,104.0
+2025-11-13,Eau de Toilette,124,66.0
+2025-11-13,Home Fragrance,196,165.0
+2025-11-13,Skincare Bundle,141,104.0
+2025-11-13,Eau de Parfum,287,117.0
+2025-11-14,Eau de Toilette,147,48.0
+2025-11-14,Home Fragrance,181,145.0
+2025-11-14,Eau de Parfum,210,102.0
+2025-11-14,Skincare Bundle,145,121.0
+2025-11-15,Home Fragrance,151,120.0
+2025-11-15,Eau de Toilette,143,40.0
+2025-11-15,Eau de Parfum,227,81.0
+2025-11-15,Skincare Bundle,115,94.0
+2025-11-16,Eau de Toilette,128,51.0
+2025-11-16,Home Fragrance,204,115.0
+2025-11-16,Eau de Parfum,120,76.0
+2025-11-16,Skincare Bundle,138,69.0
+2025-11-17,Eau de Toilette,96,50.0
+2025-11-17,Eau de Parfum,176,66.0
+2025-11-17,Home Fragrance,151,121.0
+2025-11-17,Skincare Bundle,67,68.0
+2025-11-18,Skincare Bundle,99,69.0
+2025-11-18,Eau de Toilette,21,46.0
+2025-11-18,Home Fragrance,188,128.0
+2025-11-18,Eau de Parfum,255,84.0
+2025-11-19,Eau de Parfum,169,93.0
+2025-11-19,Eau de Toilette,110,27.0
+2025-11-19,Home Fragrance,169,109.0
+2025-11-19,Skincare Bundle,148,89.0
+2025-11-20,Home Fragrance,164,182.0
+2025-11-20,Skincare Bundle,163,129.0
+2025-11-20,Eau de Parfum,174,135.0
+2025-11-20,Eau de Toilette,136,79.0
+2025-11-21,Eau de Toilette,207,73.0
+2025-11-21,Home Fragrance,205,163.0
+2025-11-21,Skincare Bundle,149,127.0
+2025-11-21,Eau de Parfum,134,150.0
+2025-11-22,Home Fragrance,94,91.0
+2025-11-22,Eau de Parfum,152,103.0
+2025-11-22,Eau de Toilette,150,37.0
+2025-11-22,Skincare Bundle,56,93.0
+2025-11-23,Eau de Parfum,221,117.0
+2025-11-23,Skincare Bundle,67,77.0
+2025-11-23,Home Fragrance,195,123.0
+2025-11-23,Eau de Toilette,121,45.0
+2025-11-24,Eau de Parfum,145,118.0
+2025-11-24,Skincare Bundle,47,83.0
+2025-11-24,Home Fragrance,171,156.0
+2025-11-24,Eau de Toilette,113,73.0
+2025-11-25,Home Fragrance,179,156.0
+2025-11-25,Eau de Parfum,133,137.0
+2025-11-25,Skincare Bundle,128,109.0
+2025-11-25,Eau de Toilette,139,74.0
+2025-11-26,Eau de Toilette,107,76.0
+2025-11-26,Skincare Bundle,124,114.0
+2025-11-26,Home Fragrance,162,161.0
+2025-11-26,Eau de Parfum,136,132.0
+2025-11-27,Skincare Bundle,56,94.0
+2025-11-27,Home Fragrance,222,133.0
+2025-11-27,Eau de Toilette,234,103.0
+2025-11-27,Eau de Parfum,137,136.0
+2025-11-28,Home Fragrance,174,129.0
+2025-11-28,Eau de Toilette,147,95.0
+2025-11-28,Eau de Parfum,205,132.0
+2025-11-28,Skincare Bundle,153,91.0
+2025-11-29,Home Fragrance,103,89.0
+2025-11-29,Skincare Bundle,79,77.0
+2025-11-29,Eau de Parfum,90,98.0
+2025-11-29,Eau de Toilette,58,75.0
+2025-11-30,Home Fragrance,144,159.0
+2025-11-30,Skincare Bundle,71,128.0
+2025-11-30,Eau de Toilette,85,75.0
+2025-11-30,Eau de Parfum,67,150.0
+2025-12-01,Eau de Toilette,196,84.0
+2025-12-01,Eau de Parfum,145,156.0
+2025-12-01,Home Fragrance,202,164.0
+2025-12-01,Skincare Bundle,138,99.0
